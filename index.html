@@ -264,7 +264,7 @@ if(page===4 || page===6){
   }else{
     const key=theme();
     return mountPortrait(host,page,{look:themes[key],base:'./assets/posters/poster-'+key+'.png',
-      illustration:assets['bench-couple'],photo,tags:selected.map(x=>x.label),onBack:()=>go(4),
+      illustration:'./assets/reveal/poster-avatar.png',photo,tags:selected.map(x=>x.label),onBack:()=>go(4),
       onRestart:()=>{selected.fill(null);attitudeDraft='';photo='';photoEnabled=false;go(0)}});
   }
   return;
