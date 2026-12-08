@@ -229,7 +229,14 @@ const brand='<img class="status-brand" width="491" height="186" src="./assets/st
 const next=(label,disabled=false)=>'<button type="button" class="action van-button" data-next '+(disabled?'disabled':'')+'>'+label+'</button>';
 const back='<button class="back" data-back>上一步</button>';
 function footer(left,right){return '<footer class="route-footer">'+left+right+'</footer>'}
-function theme(){const votes=selected.map(x=>x.theme).filter(Boolean);return votes.slice().reverse().sort((a,b)=>votes.filter(x=>x===b).length-votes.filter(x=>x===a).length)[0]}
+function theme() {
+  if (selected[1]?.label === '二次元') return 'yellow';
+
+  const votes = selected.map(x => x.theme).filter(Boolean);
+  return votes.slice().reverse().sort((a, b) =>
+    votes.filter(x => x === b).length - votes.filter(x => x === a).length
+  )[0];
+}
 // Coordinates follow the 1153 × 2048 loading artwork, including the GIF's transparent margins.
 const loadingMotion = `<svg class="loading-motion" viewBox="0 0 1153 2048" preserveAspectRatio="none" aria-hidden="true">
   <defs>
