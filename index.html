@@ -253,7 +253,7 @@ const loadingMotion = `<svg class="loading-motion" viewBox="0 0 1153 2048" prese
     <path d="M337 740 Q384 777 419 811 Q398 765 369 740Z" fill="#fce600"/>
     <path d="M308 800 Q350 825 400 853 Q377 818 351 800Z" fill="#3faa40"/>
   </g>
-  <image href="./assets/reveal/dog.gif" x="4.5" y="599" width="1161" height="653"/>
+  <image href="./assets/reveal/dog.webp" x="4.5" y="599" width="1161" height="653"/>
   <g fill="#5ca0f5" class="loading-ellipsis">
     <rect x="771" y="1354" width="25" height="29"/>
     <rect x="797" y="1354" width="25" height="29"/>
@@ -266,7 +266,7 @@ main=hostRoot;choicesMotion=null;
 if(page===4 || page===6){
   const host=document.createElement('div');main.replaceChildren(host);
   if(page===4){
-    for(const asset of ['loading.jpg','walk-pose.png','dog.gif']){
+    for(const asset of ['loading.jpg','walk-pose.png','dog.webp']){
       const preload=new Image();preload.src='./assets/reveal/'+asset;
     }
     return mountPortrait(host,page,{initialPhoto:photo,initialEnabled:photoEnabled,
